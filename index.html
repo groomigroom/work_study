@@ -48,8 +48,10 @@
         let hundredPagesTrainTop = 0
 
         function hundredPagesTrainGoUp() {
-            hundredPagesTrainTop -= 100
-            document.querySelector("#hundred_pages_train").style.top = `${hundredPagesTrainTop}vh`
+            if (hundredPagesTrainTop != -100) {
+                hundredPagesTrainTop -= 100
+                document.querySelector("#hundred_pages_train").style.top = `${hundredPagesTrainTop}vh`
+            }
         }
     </script>
 </body>
