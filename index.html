@@ -62,22 +62,28 @@
         }
 
         window.addEventListener("keydown", (event) => {
-            switch (event.code) {
-                case "ArrowUp":
-                    if (full_train_top !== -700) {
-                        full_train_top -= 100;
-                        break;
-                    } else {
-                        break;
-                    }
-                case "ArrowDown":
-                    if (full_train_top !== 0) {
-                        full_train_top += 100;
-                        break;
-                    }
-                default:
-                    return;
+            if(event.code == "ArrowUp") {
+                hundredPagesTrainGoUp()
+            } else if (event.code == "ArrowDown") {
+                hundredPagesTrainGoDown()
             }
+
+            // switch (event.code) {
+            //     case "ArrowUp":
+            //         if (full_train_top !== -700) {
+            //             full_train_top -= 100;
+            //             break;
+            //         } else {
+            //             break;
+            //         }
+            //     case "ArrowDown":
+            //         if (full_train_top !== 0) {
+            //             full_train_top += 100;
+            //             break;
+            //         }
+            //     default:
+            //         return;
+            // }
 
             //화살표 키로 화면이 내려가는 현상 방지하기
             event.preventDefault();
