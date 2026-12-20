@@ -24,7 +24,7 @@
 <body>
     <section style="width: 100%; height: 100vh; position: relative;">
         <button style="position: fixed; bottom: 80px; z-index: 22;" onclick="hundredPagesTrainGoUp()">위로</button>
-        <button style="position: fixed; bottom: 40px; z-index: 22;">아래로</button>
+        <button style="position: fixed; bottom: 40px; z-index: 22;" onclick="hundredPagesTrainGoDown()">아래로</button>
         <section style="width: 100%; height: 100vh; overflow: hidden; position: relative;">
             <section id="hundred_pages_train" style="width: 100%; height: 200vh; position: absolute; top: 0; left: 0; transition: all 0.6s ease 0s;">
                 <!--1page-->
@@ -50,6 +50,13 @@
         function hundredPagesTrainGoUp() {
             if (hundredPagesTrainTop != -100) {
                 hundredPagesTrainTop -= 100
+                document.querySelector("#hundred_pages_train").style.top = `${hundredPagesTrainTop}vh`
+            }
+        }
+
+        function hundredPagesTrainGoDown() {
+            if (hundredPagesTrainTop != 0) {
+                hundredPagesTrainTop += 100
                 document.querySelector("#hundred_pages_train").style.top = `${hundredPagesTrainTop}vh`
             }
         }
