@@ -1,1 +1,184 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>커서로</title>
+    <style>
+        /*
+        기본색상 #fcfcfc
+        #333
 
+        margin 40px
+        border-radius 25px
+        */
+        @font-face {
+            font-family: 'Pretendard';
+            src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-Thin.woff2') format('woff2');
+            font-weight: 100;
+            font-display: swap;
+        }
+
+        @font-face {
+            font-family: 'Pretendard';
+            src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-ExtraLight.woff2') format('woff2');
+            font-weight: 200;
+            font-display: swap;
+        }
+
+        @font-face {
+            font-family: 'Pretendard';
+            src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-Light.woff2') format('woff2');
+            font-weight: 300;
+            font-display: swap;
+        }
+
+        @font-face {
+            font-family: 'Pretendard';
+            src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-Regular.woff2') format('woff2');
+            font-weight: 400;
+            font-display: swap;
+        }
+
+        @font-face {
+            font-family: 'Pretendard';
+            src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-Medium.woff2') format('woff2');
+            font-weight: 500;
+            font-display: swap;
+        }
+
+        @font-face {
+            font-family: 'Pretendard';
+            src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-SemiBold.woff2') format('woff2');
+            font-weight: 600;
+            font-display: swap;
+        }
+
+        @font-face {
+            font-family: 'Pretendard';
+            src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-Bold.woff2') format('woff2');
+            font-weight: 700;
+            font-display: swap;
+        }
+
+        @font-face {
+            font-family: 'Pretendard';
+            src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-ExtraBold.woff2') format('woff2');
+            font-weight: 800;
+            font-display: swap;
+        }
+
+        @font-face {
+            font-family: 'Pretendard';
+            src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-Black.woff2') format('woff2');
+            font-weight: 900;
+            font-display: swap;
+        }
+
+        @font-face {
+            font-family: 'PretendardVariable';
+            src: url('https://cdn.jsdelivr.net/gh/Project-Noonnu/2611030106@font-variable-694/variable-694/PretendardVariable.woff2') format('woff2');
+            font-weight: 45 930;
+            font-display: swap;
+        }
+
+        /* 가변: font-family: 'PretendardVariable'; font-variation-settings: "wght" 400; */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            letter-spacing: -0.02em;
+            color: #333;
+            font-family: 'Pretendard';
+        }
+    </style>
+</head>
+<body>
+    <section class="w-[100%] h-[100vh] relative">
+        <div class="fixed bottom-[80px] left-[80px] z-22">
+            <div class="cursor-pointer" onclick="hundredPagesTrainGoUp()">다음
+                <div class="w-[20px] h-[20px] relative rotate-45">
+                    <div class="w-[20px] h-[7px] bg-[#333] rounded-[3.5px] absolute top-0 left-0"></div>
+                    <div class="w-[7px] h-[20px] bg-[#333] rounded-[3.5px] absolute top-0 left-0"></div>
+                </div>
+            </div>
+            <div class="cursor-pointer" onclick="hundredPagesTrainGoDown()">이전
+                            <div class="w-[20px] h-[20px] relative rotate-225">
+                    <div class="w-[20px] h-[7px] bg-[#333] rounded-[3.5px] absolute top-0 left-0"></div>
+                    <div class="w-[7px] h-[20px] bg-[#333] rounded-[3.5px] absolute top-0 left-0"></div>
+                </div>
+            </div>
+        </div>
+        <section class="w-[100%] h-[100vh] overflow-hidden relative">
+            <section id="hundred_pages_train" class="w-[100%] h-[200vh] absolute top-0 left-0 transition-all duration-600 ease-in-out delay-0">
+                <!--1page-->
+                <section class="hundred_pages w-[100%] h-[100vh] relative bg-[#fcfcfc]">
+                    <section class="w-[calc(100%-80px)] h-[calc(100vh-80px)] absolute top-[40px] left-[40px] border-[#333] border-[5px] rounded-[25px]">
+                        <h1 class="font-semibold text-center text-[35px] absolute top-[50%] left-[50%] -translate-x-1/2 -translate-y-1/2">도루리</h1>
+                    </section>
+                </section>
+                <!--2page-->
+                <section class="hundred_pages w-[100%] h-[100vh] relative bg-[#fcfcfc]">
+                    <section class="w-[calc(100%-80px)] h-[calc(100vh-80px)] absolute top-[40px] left-[40px] border-[#333] border-[5px] rounded-[25px]">
+                        <p></p>
+                    </section>
+                </section>
+                <!--3page-->
+                <section class="hundred_pages w-[100%] h-[100vh] relative bg-[#fcfcfc]">
+                    <section class="w-[calc(100%-80px)] h-[calc(100vh-80px)] absolute top-[40px] left-[40px] border-[#333] border-[5px] rounded-[25px]">
+                        
+                    </section>
+                </section>
+            </section>
+        </section>
+    </section>
+    <script>
+        let hundredPagesTrainTop = 0
+
+        function hundredPagesTrainGoUp() {
+            if (hundredPagesTrainTop != -200) {
+                hundredPagesTrainTop -= 100
+                document.querySelector("#hundred_pages_train").style.top = `${hundredPagesTrainTop}vh`
+            }
+        }
+
+        function hundredPagesTrainGoDown() {
+            if (hundredPagesTrainTop != 0) {
+                hundredPagesTrainTop += 100
+                document.querySelector("#hundred_pages_train").style.top = `${hundredPagesTrainTop}vh`
+            }
+        }
+
+        window.addEventListener("keydown", (event) => {
+            if(event.code == "ArrowUp") {
+                hundredPagesTrainGoUp()
+            } else if (event.code == "ArrowDown") {
+                hundredPagesTrainGoDown()
+            }
+
+            // switch (event.code) {
+            //     case "ArrowUp":
+            //         if (full_train_top !== -700) {
+            //             full_train_top -= 100;
+            //             break;
+            //         } else {
+            //             break;
+            //         }
+            //     case "ArrowDown":
+            //         if (full_train_top !== 0) {
+            //             full_train_top += 100;
+            //             break;
+            //         }
+            //     default:
+            //         return;
+            // }
+
+            //화살표 키로 화면이 내려가는 현상 방지하기
+            event.preventDefault();
+        })
+
+    </script>
+</body>
+</html>
