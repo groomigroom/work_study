@@ -5,5 +5,5 @@
 
 * https://cbt.linkareer.com/cbt/onequestions/2095?multipleProblemIdx=109629
 * 42분부터 풀기
-* 36번 밤 40가지
+* 37번 밤 40가지
 
