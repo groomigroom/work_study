@@ -4,5 +4,5 @@
 * 이건 일단 분석해 놓기
 
 * https://cbt.linkareer.com/cbt/onequestions/2095?multipleProblemIdx=109629
-* 35번부터 풀기
+* 36번부터 풀기
 
