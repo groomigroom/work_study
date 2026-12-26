@@ -4,7 +4,7 @@
 * 이건 일단 분석해 놓기
 
 * https://cbt.linkareer.com/cbt/onequestions/2095?multipleProblemIdx=109629
-* 52부터 풀기
+* 58부터 풀기
 * 38번 밤 40가지
-* 49따로 52-55따로
+* 49따로 52-55따로 57
 
