@@ -5,6 +5,6 @@
 
 * https://cbt.linkareer.com/cbt/onequestions/2095?multipleProblemIdx=109629
 * 58부터 풀기
-* 39번 밤 40가지
+* 40가지
 * 49따로 52-55따로 57
 
