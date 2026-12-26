@@ -4,6 +4,6 @@
 * 이건 일단 분석해 놓기
 
 * https://cbt.linkareer.com/cbt/onequestions/2095?multipleProblemIdx=109629
-* 44분부터 풀기
+* 47ㅂ부터 풀기
 * 38번 밤 40가지
 
