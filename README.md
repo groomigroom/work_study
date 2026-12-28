@@ -4,7 +4,7 @@
 * 이건 일단 분석해 놓기
 
 * https://cbt.linkareer.com/cbt/onequestions/2095?multipleProblemIdx=109629
-* 67터 풀기
+* 68터 풀기
 
 * 49따로 52-55따로 57 66
 
